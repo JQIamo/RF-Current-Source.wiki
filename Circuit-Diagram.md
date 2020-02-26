@@ -1,6 +1,6 @@
 ![circuit diagram:](https://github.com/JQIamo/RF-Current-Source/blob/master/Documentation/schematic.png)
 
-### Overview
+### Explanation
 
 The figure above shows the circuit diagram for the RF voltage-controlled current source (VCCS).
 R<sub>in</sub> and C<sub>in</sub> set the low-frequency corner and impedance match to an external RF source, such as a DDS.
