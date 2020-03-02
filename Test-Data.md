@@ -4,8 +4,8 @@
 
 The picture above shows data for and simulations of the RF current source driving a loop antenna (see [RF_antenna.brd and RF_antenna_B.brd](https://github.com/JQIamo/RF-Current-Source/tree/master/RF-antenna)).
 The blue and red curves correspond to low-signal and large-signal response, respectively.
-The dashed curve is a lumped-element simulation of the RF-Current-Source as depicted in [[Circuit Diagram]] with L<sub>c<\sub> and C<sub>p<\sub> adjusted to fit the data.
-The dotted curve uses the formula for a loop antenna to guess L<sub>c<\sub> = 220 nH, but all other parameters are the same as for the dashed curve.
+The dashed curve is a lumped-element simulation of the RF-Current-Source as depicted in [[Circuit Diagram]] with L<sub>c</sub> and C<sub>p</sub> adjusted to fit the data.
+The dotted curve uses the formula for a loop antenna to guess L<sub>c</sub> = 220 nH, but all other parameters are the same as for the dashed curve.
 The dash-dotted curve is a simulation of the loop antenna when it is terminated with 50 Ohms and driven by an RF power amplifier (assumed to be a perfect AC voltage source).
 
 ## linked-D antennas
