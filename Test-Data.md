@@ -8,7 +8,7 @@ The dashed curve is a lumped-element simulation of the RF-Current-Source as depi
 The dotted curve uses the formula for a loop antenna to guess L<sub>c</sub> = 220 nH, but all other parameters are the same as for the dashed curve.
 The dash-dotted curve is a simulation of the loop antenna when it is terminated with 50 Ohms and driven by an RF power amplifier (assumed to be a perfect AC voltage source).
 
-### Populated components
+#### Populated components
 
 | Component | Value    |
 | --------- | -------- |
@@ -25,7 +25,7 @@ The picture above shows data for the "linked-D" antennas (see [RF_antenna.brd an
 The blue and red curves show the small-signal response of the two different antenna layouts on each board.
 The two current sources were setup with all the same component values, so the different response of the two antennas is likely caused by slightly different inductance.
 
-### Populated components
+#### Populated components
 
 | Component | Value    |
 | --------- | -------- |
