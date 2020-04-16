@@ -11,4 +11,4 @@ U<sub>1</sub> servos the voltage across R<sub>s</sub> (and therefore the current
 The DC transconductance is (1+R<sub>f</sub>/R<sub>g</sub>)/R<sub>s</sub>, which should be set to match the dynamic range of the RF source to the desired antenna current range.
 The gain compensation inductor L<sub>g</sub> flattens the peak in the response caused by the RLC circuit formed by L<sub>c</sub> and the output impedance of the current-feedback amplifier.
 L<sub>g</sub> needs to be tuned empirically for each antenna to achieve the best performance.
-We have found that a good initial guess is L<sub>g</sub> = 2*R<sub>g</sub>/&omega;<sub>n</sub> (see Initial Setup).   
+We have found that a good initial guess is L<sub>g</sub> = 2*R<sub>g</sub>/&omega;<sub>n</sub> (see [[Initial Setup|Initial Setup]]).   
