@@ -8,12 +8,14 @@ The dashed curve is a lumped-element simulation of the RF-Current-Source as depi
 
 #### Populated components
 
-| Component | Value    |
-| --------- | -------- |
-| RS        | 10 Ohm   |
-| RF        | 215 Ohm  |
-| RG        | 23.7 Ohm |
-| LG        | 220 nH   |
+| Component                 | Value    |
+| ------------------------- | -------- |
+| R<sub>s</sub><sup>*</sup> | 10 Ohm   |
+| R<sub>f</sub>             | 215 Ohm  |
+| R<sub>g</sub>             | 23.7 Ohm |
+| L<sub>g</sub>             | 220 nH   |
+
+<sup>*</sup> R<sub>s</sub> is effectively 8.33 Ohm due to the parallel impedance of the spectrum analyzer.
 
 ## linked-D antennas
 
@@ -25,9 +27,11 @@ The two current sources were setup with all the same component values, so the di
 
 #### Populated components
 
-| Component | Value    |
-| --------- | -------- |
-| RS        | 10 Ohm   |
-| RF        | 422 Ohm  |
-| RG        | 46.4 Ohm |
-| LG        | 180 nH   |
+| Component                 | Value    |
+| ------------------------- | -------- |
+| R<sub>s</sub><sup>*</sup> | 10 Ohm   |
+| R<sub>f</sub>             | 422 Ohm  |
+| R<sub>g</sub>             | 46.4 Ohm |
+| L<sub>g</sub>             | 180 nH   |
+
+<sup>*</sup> R<sub>s</sub> is effectively 8.33 Ohm due to the parallel impedance of the spectrum analyzer.
