@@ -7,4 +7,7 @@
   <img align="center" src="https://github.com/JQIamo/RF-Current-Source/blob/master/Documentation/omega_n.png" 
   alt="Equation 1" width="400"/>
 </p>
-4. Remove the short across L<sub>g</sub> and place L<sub>g</sub> = 
+4. Remove the short across L<sub>g</sub> and place L<sub>g</sub> = 2*R<sub>g</sub>/&omega;<sub>n</sub>.
+5. Remeasure the response of the circuit and adjust L<sub>g</sub> until you're satisfied.
+
+Note: Placing the RF antenna close to a large conductor (such as an electromagnet or vacuum chamber) will change L<sub>c</sub> and therefore the value for L<sub>g</sub> that yields the flattest transadmittance.
