@@ -15,7 +15,3 @@
 5. Remeasure the response of the circuit and adjust L<sub>g</sub> until you're satisfied.
 
 **Note:** Placing the RF antenna close to a large conductor (such as an electromagnet or vacuum chamber) will change L<sub>c</sub> and therefore the value for L<sub>g</sub> that yields the flattest transadmittance.
-
-## Note on Components
-
-To get the best performance, L<sub>g</sub> must have a high self-resonant frequency. We have found that chip inductors from Coilcraft yield good performance. The pads on our circuit are for Coilcraft's 1008 chip inductor package.
