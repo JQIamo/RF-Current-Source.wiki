@@ -1,6 +1,6 @@
 ## New Integrated Antennas
 
-A minimal footprint of the RF current source can be found in [RF-VtoI.sch and RF-VtoI.brd](https://github.com/JQIamo/RF-Current-Source/tree/master/RF-antenna). The RF-VtoI eagle files are designed to be imported into another eagle project that contains the PCB antenna design (see [RF_antenna.brd and RF_antenna_B.brd](https://github.com/JQIamo/RF-Current-Source/tree/master/RF-antenna) for examples).
+A minimal footprint of the RF current source can be found in [RF-VtoI.sch and RF-VtoI.brd](https://github.com/JQIamo/RF-Current-Source/tree/master/RF-antenna). The RF-VtoI eagle files are designed to be imported into another eagle project that contains the PCB antenna design (see [RF_antenna.brd and RF_antenna_B.brd](https://github.com/JQIamo/RF-Current-Source/tree/master/RF-antenna) for examples). The output of the current feedback amplifier just needs to be connected to R<sub>s</sub> via a PCB trace that defines the antenna.
 
 ## Note on Components
 
