@@ -1,0 +1,1 @@
+Our derivation of the open-loop and closed-loop transfer functions of the RF VCCS is in the [Supplemental Material](https://github.com/JQIamo/RF-Current-Source/blob/master/Documentation/Supplemental%20Online%20Material.pdf) in the Documentation folder.
